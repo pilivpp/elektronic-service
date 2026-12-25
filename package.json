@@ -1,0 +1,9 @@
+{
+  "name": "elektronic-service",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test src/site.test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
